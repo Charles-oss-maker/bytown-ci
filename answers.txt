@@ -1,0 +1,3 @@
+Q1: The package job uses needs: test to ensure both Python test jobs pass before building the Docker image. If either test job fails, package is skipped.
+Q2: Continuous Delivery automatically tests and prepares code for release, but requires manual approval to deploy. Continuous Deployment automatically deploys every change that passes the pipeline.
+Q3: Jenkins is self-hosted, while GitHub Actions is integrated into GitHub. A company might choose Jenkins because it offers more control over its servers, plugins and CI infrastructure.
